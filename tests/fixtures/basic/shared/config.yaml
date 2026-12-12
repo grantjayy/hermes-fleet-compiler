@@ -1,0 +1,4 @@
+router: false
+items: [shared]
+nested:
+  source: shared

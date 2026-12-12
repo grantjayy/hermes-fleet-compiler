@@ -1,0 +1,5 @@
+machines:
+  machine:
+    hostnames: [test]
+    vars: {}
+    profiles: [p]

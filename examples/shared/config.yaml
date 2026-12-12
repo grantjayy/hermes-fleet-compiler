@@ -1,0 +1,8 @@
+# Settings for every profile on every machine.
+model:
+  default: anthropic/claude-sonnet-4
+  provider: openrouter
+agent:
+  max_turns: 40
+display:
+  compact: true

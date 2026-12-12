@@ -1,0 +1,4 @@
+router: true
+items: [machine]
+nested:
+  machine: yes

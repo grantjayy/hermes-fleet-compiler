@@ -1,0 +1,5 @@
+# A writing profile with a larger model and longer turns.
+model:
+  default: anthropic/claude-opus-4
+agent:
+  max_turns: 90

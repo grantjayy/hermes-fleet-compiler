@@ -1,0 +1,8 @@
+# Each machine lists the profiles it builds. bin/fleet finds the machine by host name,
+# or by HERMES_FLEET_MACHINE when that variable is set.
+machines:
+  laptop:
+    hostnames: [my-laptop]
+    # Variables for the SOUL fragments of this machine.
+    vars: {agent_name: Ada}
+    profiles: [default, writer]

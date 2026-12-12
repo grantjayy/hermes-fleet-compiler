@@ -1,0 +1,3 @@
+# The fragments of each SOUL, in order. The build looks up <machine>/<profile> first, then <machine>.
+laptop: [identity, style]
+laptop/writer: [identity]

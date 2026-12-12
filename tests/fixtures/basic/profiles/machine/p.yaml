@@ -1,0 +1,6 @@
+router: false
+items: [profile]
+nested:
+  profile: yes
+credentials:
+  token: super-secret
